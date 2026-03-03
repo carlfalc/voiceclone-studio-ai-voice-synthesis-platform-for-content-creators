@@ -1,0 +1,16 @@
+{
+  "name": "voiceclone-studio-ai-voice-synthesis-platform-for-content-creators",
+  "version": "0.1.0",
+  "description": "VoiceClone Studio is an AI-powered voice synthesis platform that enables content creators, podcasters, and video producers to generate consistent, high-quality voiceovers in their own voice or custom ",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "ai",
+    "saas",
+    "the-firm"
+  ],
+  "author": "The Firm — AI Venture Studio",
+  "license": "MIT"
+}
